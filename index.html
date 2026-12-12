@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Машинка</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #C6F8E7;
+            overflow: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: 30px;
+            right: 50px;
+            width: 60px;
+            height: 60px;
+            background: gold;
+            border-radius: 50%;
+        }
+
+        .road {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 90px;
+            background: #333;
+        }
+
+        .road::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            width: 100%;
+            height: 8px;
+            background: gray;
+        }
+
+        .car {
+            position: absolute;
+            bottom: 100px;
+            left: 10px;
+            width: 200px;
+            height: 60px;
+            background: red;
+            animation: drive 3s linear infinite;
+        }
+
+        .car::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: 30px;
+            width: 120px;
+            height: 20px;
+            background: aqua;
+        }
+
+        .car::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 20px;
+            width: 40px;
+            height: 40px;
+            background: black;
+            border-radius: 50%;
+            box-shadow: 110px 0 black;
+        }
+
+        @keyframes drive {
+            100% {
+                transform: translateX(1000px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="car"></div>
+    <div class="road"></div>
+</body>
+
+</html>
